@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-06T21:25:35 IST" name="Suite" finished-at="2026-04-06T21:26:14 IST" duration-ms="39503">
+    <groups>
+      <group name="Master">
+        <method signature="TC_AccountRegisteration_001.vertifyregistation()[pri:0, instance:testcases.TC_AccountRegisteration_001@6aba2b86]" name="vertifyregistation" class="testcases.TC_AccountRegisteration_001"/>
+        <method signature="TC_Logintestcase_002.verify_login()[pri:0, instance:testcases.TC_Logintestcase_002@661972b0]" name="verify_login" class="testcases.TC_Logintestcase_002"/>
+      </group> <!-- Master -->
+      <group name="regression">
+        <method signature="TC_AccountRegisteration_001.vertifyregistation()[pri:0, instance:testcases.TC_AccountRegisteration_001@6aba2b86]" name="vertifyregistation" class="testcases.TC_AccountRegisteration_001"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TC_Logintestcase_002.verify_login()[pri:0, instance:testcases.TC_Logintestcase_002@661972b0]" name="verify_login" class="testcases.TC_Logintestcase_002"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-04-06T21:25:35 IST" name="chrometest" finished-at="2026-04-06T21:26:14 IST" duration-ms="39503">
+      <class name="testcases.TC_AccountRegisteration_001">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testcases.TC_AccountRegisteration_001@6aba2b86]" started-at="2026-04-06T21:25:37 IST" name="setup" finished-at="2026-04-06T21:25:48 IST" duration-ms="11271" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="vertifyregistation()[pri:0, instance:testcases.TC_AccountRegisteration_001@6aba2b86]" started-at="2026-04-06T21:25:49 IST" name="vertifyregistation" finished-at="2026-04-06T21:25:56 IST" duration-ms="7134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- vertifyregistation -->
+      </class> <!-- testcases.TC_AccountRegisteration_001 -->
+      <class name="testcases.TC_Logintestcase_002">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testcases.TC_Logintestcase_002@661972b0]" started-at="2026-04-06T21:25:56 IST" name="setup" finished-at="2026-04-06T21:26:09 IST" duration-ms="13174" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_login()[pri:0, instance:testcases.TC_Logintestcase_002@661972b0]" started-at="2026-04-06T21:26:09 IST" name="verify_login" finished-at="2026-04-06T21:26:14 IST" duration-ms="5062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+      </class> <!-- testcases.TC_Logintestcase_002 -->
+    </test> <!-- chrometest -->
+  </suite> <!-- Suite -->
+</testng-results>

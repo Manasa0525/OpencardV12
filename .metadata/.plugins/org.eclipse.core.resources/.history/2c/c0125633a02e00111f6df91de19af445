@@ -1,0 +1,17 @@
+package pom;
+
+import org.testng.annotations.BeforeClass;
+
+public class loginpage {
+	@BeforeClass
+	public void setup()
+	{
+		
+	}
+	@Test
+	public void testlogin()
+	{
+		
+	}
+
+}

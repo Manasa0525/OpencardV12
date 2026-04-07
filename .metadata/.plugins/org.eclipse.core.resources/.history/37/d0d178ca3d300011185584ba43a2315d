@@ -1,0 +1,11 @@
+package pageObject;
+
+import org.openqa.selenium.WebDriver;
+
+public class MyAccountPage extends BasePage {
+
+	public void MyAccountPage(WebDriver driver)
+	{
+		super(driver);
+	}
+}

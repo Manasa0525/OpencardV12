@@ -1,0 +1,74 @@
+package pageObject;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+
+public class Registrationform  extends BasePage{
+	WebDriver driver;
+	//constructor
+	 public Registrationform(WebDriver driver)
+	 {
+		 //super--- ref to calling the constructor of the parent class
+		 super(driver);
+	 }
+	 //Locators
+	 //First Name
+	 @FindBy(xpath="//input[@id='input-firstname']")
+	 WebElement txt_fname;
+	 //Last Name+++ 
+	 @FindBy(xpath="//input[@id='input-lastname']")
+	 WebElement txt_lname;
+	 //email
+	 @FindBy(xpath="//input[@id='input-email']")
+	 WebElement txt_email;
+	 //Password
+	 @FindBy(xpath="//input[@id='input-password']")
+	 WebElement txt_pwd;
+	 // Newsletter
+	 @FindBy(xpath="//input[@name='newsletter' and @value='1']")
+	 WebElement btn_newsltr;
+	 //privacy policy
+	 @FindBy(xpath="//input[@name='agree' and @value='1']")
+	 WebElement policy_btn;
+	 //continue button
+	 @FindBy(xpath="button[normalize-space()='Continue']")
+	 WebElement continue_btn;
+	 @FindBy(xpath="//h1[normalize-space()='Your Account Has Been Created!']")
+	 WebElement confimmessage;
+	 
+	 //Method 
+	 public void setFirstname(String fname)
+	 {
+		 txt_fname.sendKeys(fname);
+	 }
+	 public void setlastname(String lname)
+	 {
+		 txt_lname.sendKeys(lname);
+	 }
+	 public void setemail(String email)
+	 {
+		 txt_email.sendKeys(email);
+	 }
+	 public void setpassword(String pwd)
+	 {
+		 txt_pwd.sendKeys(pwd);
+	 }
+	 public void newletter()
+	 {
+		 btn_newsltr.click();
+	 }
+	 public void policybtn()
+	 {
+		 policy_btn.click();
+	 }
+	 public void continuebtn()
+	 {
+		 continue_btn.click();
+	 }
+	 public void getmessage()
+	 {
+		 confimmessage.getText();
+	 }
+
+}

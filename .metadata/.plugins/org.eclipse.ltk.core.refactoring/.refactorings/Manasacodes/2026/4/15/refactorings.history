@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;reportandlistner.Itestlistener&apos; to &apos;Mylistener&apos;&#x0D;&#x0A;- Original project: &apos;Manasacodes&apos;&#x0D;&#x0A;- Original element: &apos;reportandlistner.Itestlistener&apos;&#x0D;&#x0A;- Renamed element: &apos;reportandlistner.Mylistener&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Itestlistener&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/test\/java=/test=/true=/=/optional=/true=/=/maven.pomderived=/true=/&lt;reportandlistner{Itestlistener.java[Itestlistener" matchStrategy="1" name="Mylistener" qualified="false" references="true" similarDeclarations="false" stamp="1775410000122" textual="false" version="1.0"/>
+</session>

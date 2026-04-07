@@ -1,0 +1,11 @@
+package testBase;
+
+import pageObject.HomePage;
+
+public class TC_LoginTest_002 extends BaseClass {
+	HomePage hp= new HomePage(driver);
+	hp.clickmyaccountbtn();
+	
+	
+
+}

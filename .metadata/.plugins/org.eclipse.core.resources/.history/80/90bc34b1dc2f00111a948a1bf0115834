@@ -1,0 +1,97 @@
+package pageObject;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.ui.Select;
+
+public class Registrationform  extends BasePage{
+	//constructor
+	 public Registrationform(WebDriver driver)
+	 {
+		 //super--- ref to calling the constructor of the parent class
+		 super(driver);
+	 }
+	 //Locators
+	 //Username 
+	 @FindBy(xpath="//input[@id='input-username']")
+	 WebElement username;
+	 //First Name
+	 @FindBy(xpath="//input[@id='input-firstname']")
+	 WebElement txt_fname;
+	 //Last Name+++ 
+	 @FindBy(xpath="//input[@id='input-lastname']")
+	 WebElement txt_lname;
+	 //email
+	 @FindBy(xpath="//select[@id='input-country']")
+	 WebElement txt_email;
+	 //counrydropdown
+	 @FindBy(id = "input-country")
+	 WebElement countryDropdown;
+	 //Password
+	 @FindBy(xpath="//input[@id='input-password']")
+	 WebElement txt_pwd;
+	 /*Newsletter
+	 @FindBy(xpath="//input[@name='newsletter' and @value='1']")
+	 WebElement btn_newsltr;*/
+	 /*privacy policy
+	 @FindBy(xpath="//input[@name='agree' and @value='1']")
+	 WebElement policy_btn;*/
+	 //continue button
+	 @FindBy(xpath="//button[@class='btn btn-primary btn-lg hidden-xs']")
+	 WebElement continue_btn;
+	 @FindBy(xpath="//h3[normalize-space()='Welcome to OpenCart, your account has been created']")
+	 WebElement confimmessage;
+	 
+	 //Method 
+	 public void username(String uname)
+	 {
+		 username.sendKeys(uname);
+	 }
+	 public void setFirstname(String fname)
+	 {
+		 txt_fname.sendKeys(fname);
+	 }
+	 public void setlastname(String lname)
+	 {
+		 txt_lname.sendKeys(lname);
+	 }
+	 public void setemail(String email)
+	 {
+		 txt_email.sendKeys(email);
+	 }
+	 public void setcounty(String countryName)
+	 {
+
+		 Select select = new Select(countryDropdown);
+		 select.selectByVisibleText(countryName);
+		
+	 }
+	 public void setpassword(String pwd)
+	 {
+		 txt_pwd.sendKeys(pwd);
+	 }
+	 /*
+	 public void newletter()
+	 {
+		 btn_newsltr.click();
+	 }
+	 public void policybtn()
+	 {
+		 policy_btn.click();
+	 }*/
+	 public void continuebtn()
+	 {
+		 continue_btn.click();
+	 }
+	 public String message()
+	 {
+		 try {
+			 return(confimmessage.getText());
+		 }catch(Exception e) {
+			 return(confimmessage.getText());
+		 }
+		 
+	 }
+
+}

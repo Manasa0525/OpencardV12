@@ -1,0 +1,68 @@
+package testBase;
+
+import java.time.Duration;
+
+import org.apache.commons.lang3.RandomStringUtils;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+import org.testng.Assert;
+import pageObject.HomePage;
+import pageObject.Registrationform;
+
+public class TC_AccountRegistration_001 {
+	public WebDriver driver;
+	@BeforeClass 
+	public void setup()
+	{
+		driver=new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.manage().deleteAllCookies();
+		driver.get("https://tutorialsninja.com/demo/");
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
+	}
+	@AfterClass
+	public void teaddown()
+	{
+		driver.close();
+	}
+	@Test
+	public void vertifyregistation() throws Throwable
+	{
+		HomePage hp = new HomePage(driver);
+		hp.clickmyaccountbtn();
+		hp.clickregistorbtn();
+		Registrationform rf= new Registrationform(driver);
+		rf.setFirstname(randomestring());
+		rf.setlastname(randomestring());
+		rf.setemail(randomestring()+"@gmail.com");
+		rf.settelephone(randomnumber());
+		String password = randomealphanumeric();
+		rf.setpassword(password);
+		rf.setconfirmpassword(password);
+		rf.newletter();
+		rf.policybtn();
+		rf.continuebtn();
+		String cngmg = rf.message();
+		Assert.assertEquals(cngmg, "Your Account Has Been Created!");
+	}
+	public String randomestring()
+	{
+		String generatedestring = RandomStringUtils.randomAlphabetic(5);
+		return generatedestring;
+	}
+	public String randomnumber()
+	{
+		String generatednumber = RandomStringUtils.randomNumeric(10);
+		return generatednumber;
+	}
+	public String randomealphanumeric()
+	{
+		String regestring = RandomStringUtils.randomAlphabetic(5);
+		String randnumber = RandomStringUtils.randomNumeric(10);
+		return(regestring+"@"+ randnumber);
+	}
+
+}

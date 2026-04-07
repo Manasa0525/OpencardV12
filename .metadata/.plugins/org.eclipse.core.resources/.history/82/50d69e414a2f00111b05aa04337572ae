@@ -1,0 +1,40 @@
+package pageObject;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+
+public class Registrationform  extends BasePage{
+	WebDriver driver;
+	//constructor
+	 public Registrationform(WebDriver driver)
+	 {
+		 //super--- ref to calling the constructor of the parent class
+		 super(driver);
+	 }
+	 //Locators
+	 //First Name
+	 @FindBy(xpath="//input[@id='input-firstname']")
+	 WebElement txt_fname;
+	 //Last Name+++ 
+	 @FindBy(xpath="//input[@id='input-lastname']")
+	 WebElement txt_lname;
+	 //email
+	 @FindBy(xpath="//input[@id='input-email']")
+	 WebElement txt_email;
+	 //Password
+	 @FindBy(xpath="//input[@id='input-password']")
+	 WebElement txt_pwd;
+	 // Newsletter
+	 @FindBy(xpath="//input[@id='input-newsletter']")
+	 WebElement btn_newsltr;
+	 //privacy policy
+	 @FindBy(xpath="//input[@name='agree']")
+	 WebElement policy_btn;
+	 //continue button
+	 @FindBy(xpath="button[normalize-space()='Continue']")
+	 WebElement continue_btn;
+	 
+	 
+
+}
